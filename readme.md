@@ -12,7 +12,7 @@ Penjelasan singkat tentang website ini.
 
 
 #Desain
-Palet warna: #BABC9A, #E6E3BA, #989C79   ()
+Palet warna: latar #f6f3e8 , teks #24352a, judul  ()
 Font       :
 
 ## Kredit aset
