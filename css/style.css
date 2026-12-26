@@ -81,7 +81,6 @@ body {
 }
 
 
-
 .hero-image {
   grid-column: 2;
   grid-row: 1 / 3;
@@ -92,4 +91,19 @@ body {
   aspect-ratio: 1;
   filter: drop-shadow(12px 12px 10px rgba(0, 0, 0, 0.35));
   object-fit: cover;
+}
+
+.hero-image {
+  animation: muncul 1s ease-out both;
+}
+
+@keyframes muncul {
+  from {
+    opacity: 0;
+    transform: translateY(80px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
