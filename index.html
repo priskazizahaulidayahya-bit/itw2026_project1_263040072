@@ -17,8 +17,8 @@
             <li><a href="#">home</a></li>
             <li><a href="#">about</a></li> 
             <li><a href="#">skills</a></li>
-            <li><a href="#">projects</a></li>
-            <li><a href="#">contact</a></li>
+            <li><a href="#projects">projects</a></li>
+            <li><a href="#contact">contact</a></li>
         </ul>
     </nav> 
 
@@ -30,7 +30,7 @@
                 <br> Saya Priska Zizah Aulida Yahya 
                  <br>Saya Suka Mencoba Hal Baru</h1>
                  <p>Saya Sedang Belajar Membuat Website Portfolio Dengan HTML dan CSS</p>
-                </section>
+                </section>  
 
                 <hr class="garis-pendek">
 
@@ -53,55 +53,59 @@
             <hr class="garis-pendek">
 
         <section class="projects">
-            <h4>Projects</h4>
+             <h4>project</h4>
+            <div class="project-list">
+                         <article class="project-card">
+                        <img src="assets/images/Ed_Sheeran_+_cover.png" alt="Sampul album + (Plus)">
+                        <h5>+ (Plus)</h5>
+                        <p><time datetime="2011">2011</time></p>
+                        <a href="#"class="btn-listen">cink here</a>
+                    </article>
 
-         <figure class="project-item">
-          <img src="img/project/project 1.png" alt="Project 1">
-          <a href="#">
-          <figcaption class="project-info">
-            <h5>WPU StreamFest 2026 - Neon Nights Music Festival</h5>
-            <p>lore ipsum dolor sit amet</p>
-          </figcaption>
-        </figure>
+                    <article class="project-card">
+                        <img src="assets/images/X.jpeg" alt="Sampul album x (Multiply)">
+                        <h5>x (Multiply)</h5>
+                        <p><time datetime="2014">2014</time></p>
+                        <a href="#" class="btn-listen">Listen Now</a>
+                    </article>
 
-         <figure class="project-item">
-          <img src="img/project/project 2.png" alt="Project 2">
-          <a href="#"> 
-          <figcaption class="project-info">
-            <h5>WPU StreamFest 2026 - Neon Nights Music Festival</h5>
-            <p>lore ipsum dolor sit amet</p>
-          </figcaption>
-        </figure>
+                    <article class="project-card">
+                        <img src="assets/images/Ed Sheeran's new album.jpeg" alt="Sampul album ÷ (Divide)">
+                        <h5>÷ (Divide)</h5>
+                        <p><time datetime="2017">2017</time></p>
+                        <a href="#" class="btn-listen">Listen Now</a>
+                    </article>
+            </div>
 
-         <figure class="project-item">
-          <img src="img/project/project 3.png" alt="Project 3">
-          <a href="#">
-          <figcaption class="project-info">
-            <h5>WPU StreamFest 2026 - Neon Nights Music Festival</h5>
-            <p>lore ipsum dolor sit amet</p>
-          </figcaption>
-        </figure>
-        </section>
+        <hr class="garis-pendek">
 
-
-        <section class="contact">
+        <section class="contact" id="contact">
             <h6>Contact </h6>
-            <label for="name">Name:</label>
+             <p>Hubungi saya melalui formulir di bawah ini.</p>
+
+            <form>
+            <label for="name">Name:</label> <br>
             <input type="text" id="name" name="name" placeholder=" your name">
          <br>
-            <label for="email">Email:</label>
-            <input type="email" id="email" name="email" placeholder=" your email">
-            <br>
+
+            <label for="email">Email:</label> <br>
+            <input type="email" id="email" name="email" placeholder=" your email" required>
+        <br>
+
+             <label for="message">Message:</label> <br>
+             <textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+        <br>
             <button type="submit">Submit</button>
+            </form>
     </main>
 
-    <nav class="social link">
-        <ul>
-            <li><a href="#">Instagram</a></li>
-            <li><a href="#">WhatsApp</a></li>
-        </ul>
-    </nav>
+    <nav class="social-link">
+            <a href="" class="social-btn">whatsapp</a>
+            <a href="" class="social-btn">Instagram</a>
+            <a href="" class="social-btn">TikTok</a>
+            </nav>
     
-<p class="copyright"> 2026 Priska Zizah Aulida Yahya. All rights reserved.</p>
+    
+<p class="copyright"> &copy; 2026 Priska Zizah Aulida Yahya. All rights reserved.</p>
 </body>
 </html>
