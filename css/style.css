@@ -268,7 +268,7 @@ main .projects .project-list .project-card p {
 
 main .projects .project-list .project-card .btn-listen {
     display: inline-block;
-    background-color: #5dd35d;
+    background-color: #b7cfa8;
     color: white;
     padding: 8px 20px;
     border-radius: 20px;
@@ -277,7 +277,7 @@ main .projects .project-list .project-card .btn-listen {
 }
 
 main .projects .project-list .project-card .btn-listen:hover {
-    background-color: #44e644;
+    background-color: #b7cfa8;
 }
 
 
@@ -286,11 +286,11 @@ main .projects .project-list .project-card .btn-listen:hover {
     background-color: #f6f3e8;
     text-align: center;
     text-decoration: none;
-    font-size: 25px;
+    font-size: 15px;
 }
 
 .contact h6 {
-    font-size: 25px;
+    font-size: 15px;
     color: #333;
 }
 
