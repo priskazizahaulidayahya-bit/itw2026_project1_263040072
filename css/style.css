@@ -238,17 +238,22 @@ main .projects .project-list {
 
 main .projects .project-list .project-card {
     display: inline-block;
-    width: 200px;
+    width: 300px;
     margin: 15px;
     padding: 15px;
-    background-color: white;
+    background: linear-gradient(100deg,
+    #e4eddc 10%,
+    #b7cfa8 25%,
+    #b7cfa8 65%,
+    #d3e2c8 80%,
+    #9fbb8f 90%);
     border-radius: 10px;
     box-shadow: 0 2px 8px rgba(0 0 0 /0.1);
 }
     
 
 main .projects .project-list .project-card img {
-    width: 150px;
+    width: 250px;
     height: 150px;
     border-radius: 8px 10px;
     margin-bottom: 10px;
