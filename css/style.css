@@ -153,6 +153,7 @@ body {
     .hero {
         grid-template-columns: 1fr;
         text-align: center;
+        display: grid;
     }
     
     .hero-image {
@@ -160,12 +161,13 @@ body {
         grid-row: 1;
         max-width: 250px;
         margin: 0 auto 20px;
+        justify-self: center;
     }
     
     .hero h1 {
         grid-column: 1;
-        grid-row: 1;
-        margin-top: 400px;
+        grid-row: 2;
+        margin-top: 0px;
     }
     
     .hero p {
