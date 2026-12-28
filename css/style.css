@@ -154,6 +154,12 @@ body {
     margin: 20px auto;
     border: none
 }
+@media (max-width: 600px) {
+    .garis-pendek {
+        width: 60%;
+        margin: 16px auto;
+    }
+}
 
 .about {
   background: linear-gradient(35deg, #b7cfa8, #f6f3e8);
