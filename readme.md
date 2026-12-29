@@ -8,12 +8,12 @@ Kelas : B
 Live  : https://username.github.io/itw2026_project1_[nim]/
  
 ## Deskripsi
-Penjelasan singkat tentang website ini.
+Website portofolio pribadi yang dibuat dengan HTML dan CSS. dengan tema warna hijau sage dan tampilan yang menyesuaikan 
 
 
 #Desain
-Palet warna: latar-belakang #f6f3e8 , teks #24352a, kotak #b7cfa8 ()
-Font       : Vollkorn, Playfair Display
+Palet warna: latar-belakang #f6f3e8 , teks #24352a, kotak #b7cfa8 (Saya memakai warna ini karena menurut saya hijau Sage dengan warna krem dan hijau terlihat seperti lembut rapi dan nyaman untuk di liat walaupun warnanya agak kontrak)
+Font       : Vollkorn, Playfair Display (Saya memilih ini karena menurut saya enak dilihat walaupun tidak terlalu elegan dan cukup terlihat rapi)
 
 ## Kredit aset
 Foto hero oleh....dari Unsplash (link)
