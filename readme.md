@@ -5,7 +5,7 @@ Nama Website
 Nama  :priska zizah aulida yahya
 NIM   :263040072
 Kelas : B
-Live  : https://username.github.io/itw2026_project1_[nim]/
+Live  : https://priskazizahaulidayahya-bit.github.io/itw2026_project1_263040072/
  
 ## Deskripsi
 Website portofolio pribadi yang dibuat dengan HTML dan CSS. dengan tema warna hijau sage dan tampilan yang menyesuaikan 
